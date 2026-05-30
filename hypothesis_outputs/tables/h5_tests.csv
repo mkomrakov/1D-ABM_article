@@ -1,0 +1,2 @@
+metric,clock_var,event_var,levene_stat,levene_p,clock_total_traders_spearman,clock_total_traders_p,event_total_traders_spearman,event_total_traders_p
+normalized_recovery_dispersion,1.44041431356253,1.3737128019186697,2.0016842238508166,0.15718468846224068,-0.29153540911524256,6.785290257368227e-52,0.007706378624751613,0.6951069159115579

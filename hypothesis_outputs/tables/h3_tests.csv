@@ -1,0 +1,3 @@
+metric,group_col,groups,anova_stat,anova_p,levene_stat,levene_p
+spread_recovery_clock,n_mm,"[0, 1, 2, 3, 4, 5]",1.4393994695983074,0.21327500793016219,1.963764115452137,0.0835977576924998
+impacted_depth_recovery_clock,n_mm,"[0, 1, 2, 3, 4, 5]",,,1.3607314128258405,0.23860787368827793

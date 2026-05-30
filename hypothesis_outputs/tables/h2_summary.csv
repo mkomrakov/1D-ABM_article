@@ -1,0 +1,5 @@
+shock_side,n_mm,spread_recovery_clock,impacted_depth_recovery_clock,impacted_depth_immediate_deterioration
+buy,0,18.0,1.4285714285714286,14.215833333333336
+buy,1,20.076923076923077,1.0,8.235833333333334
+sell,0,22.3,2.310344827586207,12.869166666666667
+sell,1,19.9,1.0,4.939999999999998
