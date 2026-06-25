@@ -1,0 +1,23 @@
+\begin{tabular}{lllllrrrrl}
+\toprule
+check_name & parameter_changed & parameter_value & scenario & metric & mean & std & bootstrap_ci_low & bootstrap_ci_high & interpretation \\
+\midrule
+recovery_window_sensitivity & recovery_consecutive_observations & 3 & cascade_5x_minus4_dt10 & recovery_time & 144.1304 & 22.0254 & 134.9109 & 153.1739 & Computed by changing the consecutive-observation requirement while keeping the same raw price paths. \\
+recovery_window_sensitivity & recovery_consecutive_observations & 5 & cascade_5x_minus4_dt10 & recovery_time & 146.2174 & 23.0611 & 136.7380 & 155.6978 & Computed by changing the consecutive-observation requirement while keeping the same raw price paths. \\
+recovery_window_sensitivity & recovery_consecutive_observations & 10 & cascade_5x_minus4_dt10 & recovery_time & 147.3158 & 22.0178 & 137.4737 & 157.1053 & Computed by changing the consecutive-observation requirement while keeping the same raw price paths. \\
+market_maker_share_sensitivity & n_mm & 0 & robust_no_market_maker_cascade_5x_minus4_dt10 & max_drawdown & 0.2100 & 0.0414 & 0.1958 & 0.2245 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 0 & robust_no_market_maker_cascade_5x_minus4_dt10 & recovery_time & 130.2174 & 24.5782 & 120.9130 & 140.9565 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 0 & robust_no_market_maker_cascade_5x_minus4_dt10 & spread_after & 3.3960 & 2.1585 & 2.6580 & 4.1553 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 0 & robust_no_market_maker_cascade_5x_minus4_dt10 & depth_after & 918.6067 & 25.2047 & 909.2463 & 926.8405 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 1 & robust_baseline_market_maker_cascade_5x_minus4_dt10 & max_drawdown & 0.2035 & 0.0279 & 0.1942 & 0.2133 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 1 & robust_baseline_market_maker_cascade_5x_minus4_dt10 & recovery_time & 146.2174 & 23.0611 & 136.7380 & 155.6978 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 1 & robust_baseline_market_maker_cascade_5x_minus4_dt10 & spread_after & 3.0607 & 2.3757 & 2.2445 & 3.8947 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 1 & robust_baseline_market_maker_cascade_5x_minus4_dt10 & depth_after & 941.8267 & 35.0278 & 929.2265 & 954.4678 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 3 & robust_high_market_maker_cascade_5x_minus4_dt10 & max_drawdown & 0.2010 & 0.0166 & 0.1949 & 0.2069 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 3 & robust_high_market_maker_cascade_5x_minus4_dt10 & recovery_time & 161.7500 & 16.7396 & 149.8750 & 172.2500 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 3 & robust_high_market_maker_cascade_5x_minus4_dt10 & spread_after & 1.3067 & 1.4266 & 0.8580 & 1.8767 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+market_maker_share_sensitivity & n_mm & 3 & robust_high_market_maker_cascade_5x_minus4_dt10 & depth_after & 989.6267 & 30.0682 & 978.6253 & 1000.0613 & Computed by rerunning the same cascade with a different number of MarketMaker agents. \\
+theta_sensitivity & theta & lower/baseline/higher & NA & failed_fraction & NA & NA & NA & NA & Not implemented: the repository has no theta_i failure-threshold mechanism. \\
+beta_R_sensitivity & beta,R & grid & NA & failed_fraction & NA & NA & NA & NA & Not implemented: the repository has no beta/R contagion network. \\
+\bottomrule
+\end{tabular}
